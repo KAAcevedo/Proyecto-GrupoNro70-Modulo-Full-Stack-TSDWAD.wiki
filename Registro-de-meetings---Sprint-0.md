@@ -6,7 +6,9 @@
 > > * utilizar un grupo de WhatsApp para mantener una comunicación constante entre los miembros del equipo y coordinar las tareas de una manera mas fluida.
 
 **# Daily 20/09**
-
+> En esta reunión se comenzó con la escritura de la Especificación de Requisitos según el estándar de IEEE 830. En esta oportunidad el equipo se focalizó en los objetivos del documento en función de ayudar a los clientes a describir con precisión lo que quieren en el software. 
+Se reflexionó de manera grupal, sobre los alcances de este sistema de información web y las posibles limitaciones en su implementación. 
+ 
 **# Daily 22/09**
 
 **# Daily 27/09**
