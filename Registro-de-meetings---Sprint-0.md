@@ -10,7 +10,8 @@
 Se reflexionó de manera grupal, sobre los alcances de este sistema de información web y las posibles limitaciones en su implementación. 
  
 **# Daily 22/09**
-
+> Durante el encuentro grupal se avanzó sobre las definiciones, acrónimos y abreviaturas a utilizar en el documento. Asimismo, se reflexionó sobre las características de los usuarios. Todo esto se fue plasmando en la redacción del proyecto colaborativo. 
+  
 **# Daily 27/09**
 
 **# Daily 29/09**
