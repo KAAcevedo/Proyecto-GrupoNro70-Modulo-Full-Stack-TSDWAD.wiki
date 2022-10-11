@@ -10,11 +10,14 @@
 Se reflexionó de manera grupal, sobre los alcances de este sistema de información web y las posibles limitaciones en su implementación. 
  
 **# Daily 22/09**
-> Durante el encuentro grupal se avanzó sobre las definiciones, acrónimos y abreviaturas a utilizar en el documento. Asimismo, se reflexionó sobre las características de los usuarios. Todo esto se fue plasmando en la redacción del proyecto colaborativo. 
-  
+  > Durante la reunión se analizaron los inconvenientes para cumplir con las tareas programadas en el último encuentro debido a la salida de varios integrantes del grupo y se evaluaron estrategias para la reasignación de tareas y la incorporación de nuevos integrantes para cumplir de una manera mas eficaz con los objetivos.
+
 **# Daily 27/09**
+> En la reunión del día de la fecha se reasignaron roles y tareas de los miembros del equipo luego de la reconfiguración debido a la salida de diferentes colaboradores y las posteriores incorporaciones.
 
 **# Daily 29/09**
+> Durante el encuentro grupal se avanzó sobre las definiciones, acrónimos y abreviaturas a utilizar en el documento. Asimismo, se reflexionó sobre las características de los usuarios. Todo esto se fue plasmando en la redacción del proyecto colaborativo. 
+
 
 **# Review 03/10**
 
