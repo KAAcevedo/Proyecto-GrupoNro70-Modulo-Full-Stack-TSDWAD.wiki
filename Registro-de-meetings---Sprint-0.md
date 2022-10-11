@@ -22,4 +22,12 @@ Se reflexionó de manera grupal, sobre los alcances de este sistema de informaci
 **# Review 03/10**
 
 **# Retrospective 03/10**
-
+* Que salió bien
+> > Establecimos pautas generales de trabajo de manera ágil y nos acoplamos a ellas de manera efectiva.
+> > Pudimos sobreponernos a la deserción de colaboradores dentro del equipo y continuar con el proyecto.
+* Que podemos mejorar
+> > Mayor proactividad de los miembros del equipo para avanzar de manera mas fluida hacia los objetivos propuestos.
+> > Utilizar de manera mas efectiva los canales de diálogo para aumentar la comunicación y participación del equipo, y aumentar la claridad a la hora de comunicarnos.
+* Plan de acción
+> > Apuntar a establecer una relación mas estrecha entre los miembros del equipo para crear un ritmo de trabajo compartido aunque existan otras tareas diarias personales.
+> > Ser mas propositivos para generar una mayor dinámica de trabajo y eliminar lapsos de inactividad.
