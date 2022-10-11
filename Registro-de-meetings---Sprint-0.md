@@ -16,7 +16,7 @@ Se reflexionó de manera grupal, sobre los alcances de este sistema de informaci
 > En la reunión del día de la fecha se reasignaron roles y tareas de los miembros del equipo luego de la reconfiguración debido a la salida de diferentes colaboradores y las posteriores incorporaciones.
 
 **# Daily 29/09**
-> Durante el encuentro grupal se avanzó sobre las definiciones, acrónimos y abreviaturas a utilizar en el documento. Asimismo, se reflexionó sobre las características de los usuarios. Todo esto se fue plasmando en la redacción del proyecto colaborativo. 
+> Durante el encuentro grupal se avanzó sobre las definiciones, acrónimos y abreviaturas a utilizar en el documento. Asimismo, se reflexionó sobre las características de los usuarios. Todo esto se fue plasmando en la redacción del proyecto colaborativo. También se establecieron los plazos, actividades  faltantes y división de tareas para la culminación de la Especificación de Requisitos según el estándar de IEEE 830
 
 
 **# Review 03/10**
