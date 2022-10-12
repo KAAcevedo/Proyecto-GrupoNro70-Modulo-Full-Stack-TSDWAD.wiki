@@ -3,6 +3,7 @@
 
 > Además, se establecieron como pautas de trabajo:
 > > * reunirse dos veces por semana para realizar una valoración conjunta de los avances del proyecto para ajustar plazos de ser necesario o establecer nuevos objetivos para la siguiente reunión.
+
 > > * utilizar un grupo de WhatsApp para mantener una comunicación constante entre los miembros del equipo y coordinar las tareas de una manera mas fluida.
 
 ## **Daily 20/09**
@@ -20,6 +21,7 @@ Se reflexionó de manera grupal, sobre los alcances de este sistema de informaci
 
 # **Review 03/10**
 > Se terminaron de establecer los requerimientos del proyecto, los cuales fueron volcados dentro del formulario IEEE-830. Se apartaron y revisaron los archivos que integran la carpeta Documentación en la rama main. Se definió un bosquejo de mapa de sitio que se adjuntará a la carpeta anterior.
+
 > Pendiente reunión con el tutor de nuestro grupo para actualizar la información en torno al equipo en sí y al proyecto.
 
 # **Retrospective 03/10**
