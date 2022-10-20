@@ -7,7 +7,7 @@
 > > * utilizar un grupo de WA....
 
 ## **Daily 07/11**
-> 
+> Se definió el diseño en alta fidelidad en la web responsive para diferentes dispositivos con resoluciones distintas. Se plantearon en bocetos los modelos futuros a utilizar. 
  
 ## **Daily 11/10**
 > 
