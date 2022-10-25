@@ -10,7 +10,7 @@
 > Se definió el diseño en alta fidelidad en la web responsive para diferentes dispositivos con resoluciones distintas. Se plantearon en bocetos los modelos futuros a utilizar. 
  
 ## **Daily 11/10**
-> En esta reunión se reflexionó sobre las pautas y características principales para la elaboración del Modelado de DB. DER y  Modelo Relacional. Se distribuyeron roles y actividades específicas para cada uno de los integrantes del equipo. Se establecieron plazos para la presentación de los trabajos. 
+> En esta reunión se reflexionó sobre las pautas y características principales para la elaboración del Modelado de DB, DER y  Modelo Relacional. Se distribuyeron roles y actividades específicas para cada uno de los integrantes del equipo. Se establecieron plazos para la presentación de los trabajos. 
   
 ## **Daily 14/10**
 > Estructuración y maquetado en html de los diferentes archivos html y creación de carpetas necesarias para la organización del proyecto.
@@ -22,7 +22,7 @@
 
 # **Review 19/10**
 > Reunión con tutor para realizar un análisis del estado del proyecto.
-> Toma de nota de feedback y features a implmentar para completar y mejorar la web.
+> Toma de nota de feedback y features a implementar para completar y mejorar la web.
 
 # **Retrospective 20/10**
 * Qué salió bien:
