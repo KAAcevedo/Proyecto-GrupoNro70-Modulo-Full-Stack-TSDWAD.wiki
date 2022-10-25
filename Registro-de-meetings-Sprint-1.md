@@ -14,6 +14,7 @@
   
 ## **Daily 14/10**
 > Estructuración y maquetado en html de los diferentes archivos html y creación de carpetas necesarias para la organización del proyecto.
+
 > En el encuentro grupal se presentó ante el grupo lo pautado en la reunión del 11/10. En primer lugar, se discutió sobre la construcción del modelo conceptual (DER). Se redefinieron algunos aspectos de las entidades, atributos y relaciones entre ellas (cardinalidad). En segundo lugar, se analizó el modelo lógico (modelo relacional) a partir del DER creado previamente. Hay que destacar que se utilizó MySQL Workbench para la creación de la base de datos. En el equipo se consideraron algunos ajustes en la construcción de los distintos modelados para su presentación final. 
 
 ## **Daily 16/10**
